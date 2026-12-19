@@ -1,0 +1,18 @@
+project,discipline,budget_hours
+P1,Excavation,31000
+P1,Underground utilities,38500
+P1,Structural concrete,52000
+P1,Drilled shafts,17500
+P1,Retaining walls,24000
+P1,Drainage,14500
+P1,Asphalt paving,16500
+P1,Electrical & signals,12800
+P1,Site support,21000
+P2,Excavation,22500
+P2,Dewatering,13800
+P2,Structural concrete,61000
+P2,Piling,19500
+P2,Process piping,33000
+P2,Mechanical equipment,18500
+P2,Electrical & controls,24500
+P2,Site support,17000

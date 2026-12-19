@@ -1,0 +1,115 @@
+project,category,cost_type,estimate
+P1,Haul trucks,Shop labor,155695
+P1,Haul trucks,Vendor repairs,146375
+P1,Haul trucks,Scheduled service,217735
+P1,Haul trucks,Replacement parts,154575
+P1,Haul trucks,Undercarriage,316422
+P1,Haul trucks,Hydraulics,296191
+P1,Dozers,Shop labor,39606
+P1,Dozers,Vendor repairs,56311
+P1,Dozers,Scheduled service,81469
+P1,Dozers,Replacement parts,40394
+P1,Dozers,Undercarriage,84676
+P1,Dozers,Hydraulics,100156
+P1,Excavators,Shop labor,49947
+P1,Excavators,Vendor repairs,47611
+P1,Excavators,Scheduled service,57999
+P1,Excavators,Replacement parts,52420
+P1,Excavators,Undercarriage,86442
+P1,Excavators,Hydraulics,145831
+P1,Loaders,Shop labor,23212
+P1,Loaders,Vendor repairs,31221
+P1,Loaders,Scheduled service,37123
+P1,Loaders,Replacement parts,26082
+P1,Loaders,Undercarriage,46180
+P1,Loaders,Hydraulics,47846
+P1,Motor graders,Shop labor,22960
+P1,Motor graders,Vendor repairs,27432
+P1,Motor graders,Scheduled service,40305
+P1,Motor graders,Replacement parts,32340
+P1,Motor graders,Undercarriage,53790
+P1,Motor graders,Hydraulics,56299
+P1,Rollers,Shop labor,21367
+P1,Rollers,Vendor repairs,20153
+P1,Rollers,Scheduled service,21017
+P1,Rollers,Replacement parts,16189
+P1,Rollers,Undercarriage,36923
+P1,Rollers,Hydraulics,26518
+P1,Water trucks,Shop labor,0
+P1,Water trucks,Vendor repairs,0
+P1,Water trucks,Scheduled service,0
+P1,Water trucks,Replacement parts,0
+P1,Water trucks,Undercarriage,0
+P1,Water trucks,Hydraulics,0
+P1,Generators,Shop labor,6942
+P1,Generators,Vendor repairs,7362
+P1,Generators,Scheduled service,13989
+P1,Generators,Replacement parts,10389
+P1,Generators,Undercarriage,10539
+P1,Generators,Hydraulics,17850
+P1,Pumps,Shop labor,6824
+P1,Pumps,Vendor repairs,8568
+P1,Pumps,Scheduled service,10162
+P1,Pumps,Replacement parts,7292
+P1,Pumps,Undercarriage,14740
+P1,Pumps,Hydraulics,11367
+P1,Telehandlers,Shop labor,4728
+P1,Telehandlers,Vendor repairs,5501
+P1,Telehandlers,Scheduled service,6089
+P1,Telehandlers,Replacement parts,4218
+P1,Telehandlers,Undercarriage,7375
+P1,Telehandlers,Hydraulics,9652
+P2,Haul trucks,Shop labor,41929
+P2,Haul trucks,Vendor repairs,34548
+P2,Haul trucks,Scheduled service,119725
+P2,Haul trucks,Replacement parts,58651
+P2,Haul trucks,Undercarriage,38143
+P2,Haul trucks,Hydraulics,61233
+P2,Dozers,Shop labor,39738
+P2,Dozers,Vendor repairs,21805
+P2,Dozers,Scheduled service,58132
+P2,Dozers,Replacement parts,39705
+P2,Dozers,Undercarriage,32108
+P2,Dozers,Hydraulics,41348
+P2,Excavators,Shop labor,56382
+P2,Excavators,Vendor repairs,24700
+P2,Excavators,Scheduled service,88710
+P2,Excavators,Replacement parts,58754
+P2,Excavators,Undercarriage,34103
+P2,Excavators,Hydraulics,59758
+P2,Loaders,Shop labor,18204
+P2,Loaders,Vendor repairs,8047
+P2,Loaders,Scheduled service,23192
+P2,Loaders,Replacement parts,16963
+P2,Loaders,Undercarriage,15925
+P2,Loaders,Hydraulics,19851
+P2,Rollers,Shop labor,12225
+P2,Rollers,Vendor repairs,5960
+P2,Rollers,Scheduled service,19745
+P2,Rollers,Replacement parts,12149
+P2,Rollers,Undercarriage,8450
+P2,Rollers,Hydraulics,8392
+P2,Water trucks,Shop labor,5585
+P2,Water trucks,Vendor repairs,2876
+P2,Water trucks,Scheduled service,11110
+P2,Water trucks,Replacement parts,7492
+P2,Water trucks,Undercarriage,5225
+P2,Water trucks,Hydraulics,7053
+P2,Generators,Shop labor,0
+P2,Generators,Vendor repairs,0
+P2,Generators,Scheduled service,0
+P2,Generators,Replacement parts,0
+P2,Generators,Undercarriage,0
+P2,Generators,Hydraulics,0
+P2,Pumps,Shop labor,15037
+P2,Pumps,Vendor repairs,10677
+P2,Pumps,Scheduled service,25171
+P2,Pumps,Replacement parts,14110
+P2,Pumps,Undercarriage,15762
+P2,Pumps,Hydraulics,19383
+P2,Telehandlers,Shop labor,11168
+P2,Telehandlers,Vendor repairs,6248
+P2,Telehandlers,Scheduled service,19975
+P2,Telehandlers,Replacement parts,13283
+P2,Telehandlers,Undercarriage,10188
+P2,Telehandlers,Hydraulics,15646

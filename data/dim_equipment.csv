@@ -1,0 +1,66 @@
+equipment,project,category,size_class,weekly_rent
+HT-101,P1,Haul trucks,30-ton articulated,5200
+HT-102,P1,Haul trucks,30-ton articulated,5200
+HT-103,P1,Haul trucks,30-ton articulated,5200
+HT-104,P1,Haul trucks,30-ton articulated,5200
+HT-105,P1,Haul trucks,40-ton articulated,6900
+HT-106,P1,Haul trucks,40-ton articulated,6900
+HT-107,P1,Haul trucks,40-ton articulated,6900
+DZ-101,P1,Dozers,Mid-size,4300
+DZ-102,P1,Dozers,Mid-size,4300
+DZ-103,P1,Dozers,Large,8100
+EX-101,P1,Excavators,Compact,1500
+EX-102,P1,Excavators,Compact,1500
+EX-103,P1,Excavators,Mid-size,3900
+EX-104,P1,Excavators,Mid-size,3900
+EX-105,P1,Excavators,Large,7400
+LD-101,P1,Loaders,Wheel loader,3100
+LD-102,P1,Loaders,Wheel loader,3100
+LD-103,P1,Loaders,Skid steer,1050
+LD-104,P1,Loaders,Skid steer,1050
+MG-101,P1,Motor graders,14-ft blade,4600
+MG-102,P1,Motor graders,14-ft blade,4600
+RL-101,P1,Rollers,Smooth drum,1900
+RL-102,P1,Rollers,Smooth drum,1900
+RL-103,P1,Rollers,Padfoot,2100
+WT-101,P1,Water trucks,"4,000 gal",1700
+WT-102,P1,Water trucks,"4,000 gal",1700
+GN-101,P1,Generators,Under 100 kW,520
+GN-102,P1,Generators,Under 100 kW,520
+GN-103,P1,Generators,Under 100 kW,520
+GN-104,P1,Generators,100 kW and up,1250
+PM-101,P1,Pumps,4-inch,380
+PM-102,P1,Pumps,4-inch,380
+PM-103,P1,Pumps,8-inch,1150
+TH-101,P1,Telehandlers,"10,000 lb",1600
+HT-201,P2,Haul trucks,30-ton articulated,5200
+HT-202,P2,Haul trucks,30-ton articulated,5200
+HT-203,P2,Haul trucks,40-ton articulated,6900
+DZ-201,P2,Dozers,Mid-size,4300
+DZ-202,P2,Dozers,Large,8100
+EX-201,P2,Excavators,Compact,1500
+EX-202,P2,Excavators,Compact,1500
+EX-203,P2,Excavators,Mid-size,3900
+EX-204,P2,Excavators,Mid-size,3900
+EX-205,P2,Excavators,Large,7400
+LD-201,P2,Loaders,Wheel loader,3100
+LD-202,P2,Loaders,Skid steer,1050
+LD-203,P2,Loaders,Skid steer,1050
+RL-201,P2,Rollers,Smooth drum,1900
+RL-202,P2,Rollers,Padfoot,2100
+WT-201,P2,Water trucks,"4,000 gal",1700
+GN-201,P2,Generators,Under 100 kW,520
+GN-202,P2,Generators,Under 100 kW,520
+GN-203,P2,Generators,Under 100 kW,520
+GN-204,P2,Generators,Under 100 kW,520
+GN-205,P2,Generators,100 kW and up,1250
+GN-206,P2,Generators,100 kW and up,1250
+PM-201,P2,Pumps,4-inch,380
+PM-202,P2,Pumps,4-inch,380
+PM-203,P2,Pumps,4-inch,380
+PM-204,P2,Pumps,4-inch,380
+PM-205,P2,Pumps,8-inch,1150
+PM-206,P2,Pumps,8-inch,1150
+PM-207,P2,Pumps,8-inch,1150
+TH-201,P2,Telehandlers,"10,000 lb",1600
+TH-202,P2,Telehandlers,"10,000 lb",1600

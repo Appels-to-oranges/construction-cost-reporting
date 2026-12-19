@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Construction cost reporting | Payson Carpenter</title>
+<meta name="description" content="Three working dashboards for construction labor, rental equipment and maintenance cost, rebuilt for the web with fictional data.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%23252523'/><path d='M3 13V8h3v5zm4 0V3h3v10zm4 0V6h3v7z' fill='%23f0bf14'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@600&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the dashboards</a>
+<header><div class="wrap">
+  <div class="top">
+    <a href="https://paysoncarpenter.com">Payson Carpenter</a>
+    <nav aria-label="Profiles"><a href="https://github.com/Appels-to-oranges">GitHub</a><a href="https://www.linkedin.com/in/paysoncarpenter/">LinkedIn</a></nav>
+  </div>
+  <h1>Finding cost problems while there is still time to fix them</h1>
+  <p class="lede">I built Power BI reports for heavy civil construction projects. This page rebuilds three kinds of them so you can use them in a browser: pick a project, change the month, and click through to the detail.</p>
+  <p class="notice">All projects, machines and figures here are fictional. The originals used confidential company data, so these run on a generated dataset. This is a web version, not an export from Power BI.</p>
+  <nav class="jump" aria-label="Dashboards">
+    <a href="#labor"><b>Labor risk</b><span>Is the labor forecast believable?</span></a>
+    <a href="#rental"><b>Equipment rental</b><span>Which machines are we paying for and not using?</span></a>
+    <a href="#maintenance"><b>Equipment maintenance</b><span>Is repair spending ahead of the work?</span></a>
+  </nav>
+</div></header>
+
+<main id="main">
+<section class="case" id="labor"><div class="wrap">
+  <div class="intro">
+    <h2>Is the labor forecast believable?</h2>
+    <div>
+      <p>Project teams forecast the labor hours they have left. Those forecasts can stay close to the budget even after productivity slips.</p>
+      <p>This report tests each forecast against what crews have actually been achieving, then puts a dollar value on the difference.</p>
+    </div>
+  </div>
+  <div class="board" id="labor-board"></div>
+  <div class="method">
+    <div>
+      <h3>How the gap is calculated</h3>
+      <p class="formula">Trend hours left = (budget hours − earned hours) ÷ productivity<br>Hours gap = team’s hours left − trend hours left<br>Cost gap = hours gap × recent cost per hour</p>
+    </div>
+    <div>
+      <h3>Reading it</h3>
+      <p>A negative gap means the team is assuming better productivity than it has been getting. Three months reacts quickly and can be noisy; job to date is steadier and slower to notice a change. Work with under 300 hours in the period is marked n/a.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="case" id="rental"><div class="wrap">
+  <div class="intro">
+    <h2>Which machines are we paying for and not using?</h2>
+    <div>
+      <p>Rent is charged whether or not a machine moves. Engine-hour readings show which ones are working.</p>
+      <p>Joining the two shows idle rent by equipment type, and the detail goes down to the single machine someone could send back.</p>
+    </div>
+  </div>
+  <div class="board" id="rental-board"></div>
+  <div class="method">
+    <div>
+      <h3>How idle rent is calculated</h3>
+      <p class="formula">Utilization = metered hours ÷ rented hours<br>Idle rent = rent paid × (1 − utilization), per machine<br>Gain or loss = rent earned by completed work − rent paid</p>
+    </div>
+    <div>
+      <h3>Reading it</h3>
+      <p>Idle rent is a place to start asking questions, not a savings figure. Some machines, such as pumps, may be kept on site as standby. Gain or loss to date shows whether the project is carrying more equipment than its progress supports.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="case" id="maintenance"><div class="wrap">
+  <div class="intro">
+    <h2>Is repair spending ahead of the work?</h2>
+    <div>
+      <p>Comparing maintenance cost with the full budget can hide a problem until late in a job. Comparing it with the share of budget earned so far shows it sooner.</p>
+      <p>The report splits each overrun by equipment type and cost type, so the conversation starts with the cause.</p>
+    </div>
+  </div>
+  <div class="board" id="maint-board"></div>
+  <div class="method">
+    <div>
+      <h3>How earned maintenance is calculated</h3>
+      <p class="formula">Earned = maintenance estimate × percent of work complete<br>Gain or loss = earned − spent</p>
+    </div>
+    <div>
+      <h3>Reading it</h3>
+      <p>Equipment with spending and no estimate stays in the table with a dash, because unbudgeted cost is easy to miss when it is filtered out.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div>
+    <h2>How this was made</h2>
+    <p>A script generates the fictional records from a fixed random seed. The browser calculates every dashboard figure from those records, with no charting library.</p>
+    <p>The records are also saved as CSV files with separate fact and dimension tables, the layout Power BI works best with.</p>
+  </div>
+  <ul>
+    <li><a href="https://paysoncarpenter.com/projects">More projects</a></li>
+    <li><a href="https://github.com/Appels-to-oranges">GitHub</a></li>
+    <li><a href="https://www.linkedin.com/in/paysoncarpenter/">LinkedIn</a></li>
+  </ul>
+</div></footer>
+<script src="data/data.js"></script>
+<script src="assets/metrics.js"></script>
+<script src="assets/charts.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
